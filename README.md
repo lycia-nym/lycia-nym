@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "One never does wrong by doing right."
+> "He who knows how to wait need make no concessions."
 >
-> — Norman Vincent Peale
+> — Sigmund Freud
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

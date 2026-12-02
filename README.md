@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "He who knows how to wait need make no concessions."
+> "Absurdity is the ecstasy of intellectualism."
 >
-> — Sigmund Freud
+> — Criss Jami
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Absurdity is the ecstasy of intellectualism."
+> "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."
 >
-> — Criss Jami
+> — Miguel de Cervantes
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

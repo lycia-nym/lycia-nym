@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "The salvation of the world lies in the human heart."
+> "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service."
 >
-> — Vaclav Havel
+> — Earl Nightingale
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

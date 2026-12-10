@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Stop wasting time defending your problems and work on addressing them instead."
+> "It's much better to do good in a way that no one knows anything about it."
 >
-> — Celestine Chua
+> — Leo Tolstoy
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

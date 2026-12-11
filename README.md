@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "It's much better to do good in a way that no one knows anything about it."
+> "Nothing is really work unless you would rather be doing something else."
 >
-> — Leo Tolstoy
+> — James Matthew Barrie
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

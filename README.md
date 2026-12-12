@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Nothing is really work unless you would rather be doing something else."
+> "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."
 >
-> — James Matthew Barrie
+> — Andrew Carnegie
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

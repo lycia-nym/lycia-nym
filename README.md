@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "You are not only responsible for what you say, but also for what you do not say."
+> "A dream you dream alone is only a dream. A dream you dream together is reality."
 >
-> — Martin Luther
+> — Yoko Ono
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

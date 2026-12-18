@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."
+> "Start the day with love, spend the day with love, fill the day with love and end the day with love."
 >
-> — Robert Kiyosaki
+> — Sathya Sai Baba
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."
+> "Facts are the enemy of truth."
 >
-> — Mother Teresa
+> — Miguel de Cervantes
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

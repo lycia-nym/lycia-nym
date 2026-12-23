@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Facts are the enemy of truth."
+> "You are not only responsible for what you say, but also for what you do not say."
 >
-> — Miguel de Cervantes
+> — Martin Luther
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

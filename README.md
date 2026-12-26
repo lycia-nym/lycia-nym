@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Change is hardest at the beginning, messiest in the middle and best at the end."
+> "Preoccupied with a single leaf you won't see the tree."
 >
-> — Robin Sharma
+> — Unknown
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

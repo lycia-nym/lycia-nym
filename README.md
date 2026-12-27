@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Preoccupied with a single leaf you won't see the tree."
+> "It's your life-but only if you make it so."
 >
-> — Unknown
+> — Eleanor Roosevelt
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

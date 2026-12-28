@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "It's your life-but only if you make it so."
+> "It is the power of thought that gives man power over nature."
 >
-> — Eleanor Roosevelt
+> — Hans Christian Andersen
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

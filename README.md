@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Failure is feedback. Learn from it and move on."
+> "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass."
 >
-> — Jack Butcher
+> — Unknown
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

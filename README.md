@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass."
+> "Most people achieved their greatest success one step beyond what looked like their greatest failure."
 >
-> — Unknown
+> — Brian Tracy
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>

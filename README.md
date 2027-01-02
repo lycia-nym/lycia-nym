@@ -24,9 +24,9 @@ Seeking experiences and exploring new things are what keep me motivated. Below a
 ### ✦ Quote of the day
 
 <!-- QUOTE:START -->
-> "Most people achieved their greatest success one step beyond what looked like their greatest failure."
+> "The less people know, the more stubbornly they know it."
 >
-> — Brian Tracy
+> — Osho
 <!-- QUOTE:END -->
 
 <sub>Quotes provided by <a href="https://zenquotes.io/">ZenQuotes API</a></sub>
